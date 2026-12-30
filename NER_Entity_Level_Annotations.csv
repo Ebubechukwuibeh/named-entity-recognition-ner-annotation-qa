@@ -1,0 +1,108 @@
+﻿Record_ID,Entity_Text,Entity_Type,Start_Offset,End_Offset
+NER_024,Jens Jensen,Person,0,10
+NER_024,Danish,Other,18,23
+NER_024,West Park Commission,Organization,67,86
+NER_024,Chicago,Location,91,97
+NER_024,Illinois,Location,100,107
+NER_008,Wright,Person,0,5
+NER_008,Don Redman,Person,24,33
+NER_008,Claude Hopkins,Person,43,56
+NER_008,Cootie Williams,Person,71,85
+NER_008,Lucky Millinder,Person,95,109
+NER_008,Sy Oliver,Person,124,132
+NER_008,Louis Armstrong,Person,146,160
+NER_016,Russia,Location,246,251
+NER_016,Dagestan,Location,236,243
+NER_016,Uytash Airport,Building,186,199
+NER_016,Makhachkala,Location,221,231
+NER_016,Russian Ministry of Internal Affairs (MVD),Organization,131,172
+NER_016,2009 Makhachkala Il-76 collision,Event,4,35
+NER_016,Ilyushin Il-76 transport aircraft,Produce,90,122
+NER_020,5 kuna banknote,Other,100,114
+NER_020,Varaždin Castle,Building,33,47
+NER_020,Water castle,Building,56,67
+NER_010,Commonwealth,Organization,59,70
+NER_010,Grand Duchy of Lithuania,Location,125,148
+NER_006,Nordstrom,Person,11,19
+NER_006,Lieutenant,Other,0,9
+NER_026,Guido,Person,82,86
+NER_026,Alsogaray,Person,112,120
+NER_007,Ismailis,Organization,4,11
+NER_007,Ismaʻil ibn Jafar,Person,58,74
+NER_023,Futuna island,Location,51,63
+NER_015,Ayr Academy,Building,47,57
+NER_009,Kent College,Location,19,30
+NER_009,Canterbury,Location,35,44
+NER_009,Maidstone College of Art,Organization,47,70
+NER_009,Royal Academy,Organization,80,92
+NER_009,London,Location,95,100
+NER_009,painting,Art,142,149
+NER_019,married in October 1994,Event,4,26
+NER_019,Devizes,Location,31,37
+NER_022,football,Other,18,25
+NER_022,University of Michigan,Organization,35,56
+NER_022,National Football League (NFL),Organization,86,115
+NER_018,Le Costume,Art,58,67
+NER_018,David Mamet,Person,123,133
+NER_018,Young Vic,Building,30,38
+NER_018,London,Location,43,48
+NER_018,The Suit,Art,72,79
+NER_018,Race,Art,140,143
+NER_017,Bendigeidfran,Person,85,97
+NER_017,Wales,Location,115,119
+NER_017,Ireland,Location,124,130
+NER_017,Manawydan,Person,164,172
+NER_017,Britain,Location,240,246
+NER_017,Irish Sea,Location,45,53
+NER_025,OFK Prijedor,Organization,78,89
+NER_025,FK Željezničar Prijedor,Organization,8,30
+NER_025,Radnički,Organization,44,51
+NER_013,Hitchcock,Person,0,8
+NER_013,House Arrest,Art,60,71
+NER_013,Where the Day Takes You,Art,169,191
+NER_013,Will Smith,Person,240,249
+NER_013,Dermot Mulroney,Person,269,283
+NER_013,Lara Flynn Boyle,Person,286,301
+NER_013,Sean Astin,Person,304,313
+NER_013,Balthazar Getty,Person,316,330
+NER_013,Christian Slater,Person,337,352
+NER_013,The Ultimate Christmas Present,Art,87,116
+NER_005,Bogotá,Location,60,65
+NER_005,Colombia,Location,68,75
+NER_005,November 25,Other,80,90
+NER_027,Davis,Person,18,22
+NER_027,Democratic nomination,Event,35,55
+NER_027,primary election,Event,104,119
+NER_028,E1b-55k,Other,23,29
+NER_014,Universal Studios,Organization,30,46
+NER_014,Universal Interactive,Organization,86,106
+NER_014,Activision,Organization,158,167
+NER_014,Vivendi Universal Games,Organization,197,219
+NER_014,Activision,Organization,225,234
+NER_014,Activision Blizzard,Organization,246,264
+NER_021,Yonkers,Location,167,173
+NER_021,Ludlow,Location,268,273
+NER_030,2–4 May,Other,3,9
+NER_030,Horns Reef,Location,58,67
+NER_030,North Sea,Location,109,117
+NER_002,Glass,Person,0,4
+NER_002,Del Mar College,Organization,37,51
+NER_002,Corpus Christi,Location,74,87
+NER_012,Lake Okeechobee,Location,15,29
+NER_012,Hurricane King,Event,32,45
+NER_012,Okeechobee,Location,71,80
+NER_003,National Academy of Sciences,Organization,28,55
+NER_029,Johnson Controls-Saft,Organization,63,83
+NER_001,Galpharm Stadium,Building,42,57
+NER_001,Matt Glennon,Person,65,76
+NER_004,Leonidas,Person,14,21
+NER_004,Persian,Other,49,55
+NER_011,Schindler,Person,9,17
+NER_011,Woody Allen,Person,34,44
+NER_011,Oepedius Wrecks,Art,89,103
+NER_011,Allen,Person,116,120
+NER_011,Mia Farrow,Person,123,132
+NER_011,Julie Kavner,Person,135,146
+NER_011,Kirsten Dunst,Person,149,161
+NER_011,Larry David,Person,167,177
+NER_011,New York Stories,Art,68,83
